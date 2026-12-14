@@ -23,8 +23,8 @@
         pkgs:
         let
           image = pkgs.fetchurl {
-            url = "https://github.com/yannhodiesne/nix-fex-rootfs/releases/download/2026.12.07/fex-rootfs.erofs";
-            hash = "sha256-EQUUrvMZdUd/DIg55lUoMw3IzsoTTQhI8dUYStEX8hU=";
+            url = "https://github.com/yannhodiesne/nix-fex-rootfs/releases/download/2026.12.14/fex-rootfs.erofs";
+            hash = "sha256-NTPjFCZVcLfGiHIheE+2vSlCQMHURwVkoaxeS1wfJqk=";
           };
         in
         pkgs.runCommand "fex-rootfs-attested.erofs" { } ''
